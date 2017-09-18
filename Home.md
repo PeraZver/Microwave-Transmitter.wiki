@@ -3,5 +3,5 @@
 
 This wiki tends to provide more details on HW and SW design of Microwave transmitter. 
 
-* [[Hardware|Hardware]] 
-* [[Software|Software]] 
+1. [[Hardware|Hardware]] 
+2. [[Software|Software]] 

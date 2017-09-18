@@ -3,7 +3,6 @@
 The microwave transmitter consists of following blocks:
 
 
-
 * Synthesizer (VCO) based on MAX2871 chip and accompanying passives. This guy is able to synthesize frequencies from 25 MHz to 6 GHz.
 * Filter bank that makes sure no harmonics are generated in GHz range. There are 4 low pass filters in ranges of 1, 2, 4, and 6 GHz and these are selected via two SP4T switches.
 * Amplification block that uses programmable attenuator for the gain control and power amplifier TRF37A75 that should be able to deliver 12dBm output power. I've left some room for matching capacitors at the output to optimize PA's performance.
@@ -17,21 +16,15 @@ The microwave transmitter consists of following blocks:
 
 Two-layer PCB won't be enought for the circuit of this complexity. Luckily, OSH Park where I plan to do the fabrication, offers 4 layer PCBs with the following characteristics:
 
-**Thickness	Material	Usage	            Layer**
-
-  1.4mil	1oz Cu	  signaling and power	 top layer (L1)
-
-  6.7mil        prepreg		
-
-  0.7mil	0.5oz Cu  solid signal ground  1st inner layer (L2)
-
-   47mil	core	
-
-  0.7mil	0.5oz Cu	signaling,coupler and 3V3 power plane	2nd inner layer (L3)
-
-  6.7mil        prepreg	
-	
-  1.4mil	1oz Cu	   power plane / ground	   bottom layer (L4)
+| **Thickness**	| Material	| Usage                |      **Layer** |
+|---------------|---------------|----------------------|---------------|
+| 1.4mil        |	1oz Cu  |  signaling and power | top layer (L1)|
+|  6.7mil       |prepreg| | |	
+|  0.7mil	|0.5oz Cu | solid signal ground | 1st inner layer (L2)|
+|   47mil	|core| | |	
+|  0.7mil	|0.5oz Cu|	signaling,coupler and 3V3 power plane|	2nd inner layer (L3)|
+|  6.7mil       | prepreg | | |	
+|  1.4mil	|1oz Cu | power plane / ground |   bottom layer (L4)|
 
 Both core and prepreg are FR408, with a dielectric constant of 3.66 at 1GHz. Total board thickness is 1.6mm.
 

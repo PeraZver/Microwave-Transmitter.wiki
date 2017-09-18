@@ -1,3 +1,3 @@
 I separate software to two parts:
-* Firmware, written in C++, that runs on Teensy
-* PC software, written in Python, that runs on host computer
+* [[Firmware|Firmware]], written in C++, that runs on Teensy
+* [[PC software|PC software]], written in Python, that runs on host computer

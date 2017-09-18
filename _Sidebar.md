@@ -1,9 +1,5 @@
-1. [[Home|Home]]
-
-2. [[Hardware|Hardware]]
-
-3. [[Software|Software]]
-
-    3.1. [[Firmware|Firmware]]
-
-    3.2. [[PC Software|PC Software]]
+* [[Home|Home]]
+* [[Hardware|Hardware]]
+* [[Software|Software]]
+  * [[Firmware|Firmware]]
+  * [[PC Software|PC Software]]
